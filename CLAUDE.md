@@ -66,3 +66,7 @@ Neurology, psychiatry, and brain cancers only since 2026-11-19 (`docs/PLAN.md` s
 ## Phase routine
 
 Each phase in `docs/PLAN.md` section 6 ends with `npm run check`, `npm test`, the headless suite (from Phase 3), screenshots at 1440 x 900 and 390 x 844, and updates to `docs/PLAN.md`, `CHANGELOG.md`, and this file.
+
+## Project notes
+
+Notes live in this file, `docs/PLAN.md`, `docs/HANDOFF.md`, and `CHANGELOG.md`. Keep these notes current: update them before reporting work done, and edit them each time so they stay short. Never cut open questions, risks, or decisions that still hold. This covers all work, from the phone, iPad, Mac, or cloud. This repo is public, so leave private details out of them.
