@@ -54,6 +54,7 @@ Neurology, psychiatry, and brain cancers only since 2026-11-19 (`docs/PLAN.md` s
 
 ## Rules
 
+- Ask the owner a question only if the work stops without the answer, and say what it holds up. If it holds nothing up, mark it "Not critical" and carry on.
 - Every word on screen is text. No voices, sound, avatars, or video.
 - No market prices or stock talk.
 - Real people only appear in `quote` beats, verbatim, with the source shown. The beat before a quote states where it came from, never a question. No invented words for a real person, in any show.
